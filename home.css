@@ -1,0 +1,124 @@
+body{
+    background-color: #000000;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#Head1{
+    color: white;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 50px;
+    margin-top: 20px;
+}
+#navlist{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #333333;
+    background-size: 25px;
+}
+.navi{
+    display: inline-block;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 20px;
+    padding-left: 20px
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+a:hover{
+    background-color: hsl(39, 66%, 51%);
+}
+a:active{
+    background-color: #4CAF50;
+}
+#int{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 25px;
+    color: white;
+    margin-bottom: 15px;
+}
+#pp1{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 18px;
+    color: white;
+    margin-bottom: 20px;
+}
+#features{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 30px;
+    color: white;
+    margin-bottom: 20px;
+}
+.feature{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 18px;
+    color: white;
+    margin-bottom: 10px;
+}
+#morefeatures{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 30px;
+    color: white;
+    margin-bottom: 20px;
+}
+#extrafeatures{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 30px;
+    color: white;
+    margin-bottom: 20px;
+}
+.container1, .container2, .container3{
+    width: 80%;
+    margin: auto;
+}
+.features-list, .Morefeature-list, .Extrafeature-list{
+    display: inline-block;
+}
+.features-list, .Morefeature-list{
+    margin-right: 30px;
+    padding-right: 10px;
+}
+.container3{
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 40px;
+    border-style: solid;
+    border-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #0000;
+}
+#Register{
+    background-color: #4CAF50;
+    border: none;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin-bottom: 40px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+#joinus{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 25px;
+    color: white;
+    margin-bottom: 15px;
+}
+#pp2{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 18px;
+    color: white;
+    margin-bottom: 20px;
+}
+.container4{
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    margin-bottom: 40px;
+}

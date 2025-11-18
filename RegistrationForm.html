@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="RegistrationForm.css">
+    
+</head>
+<body>
+    <header>
+        <div class="container1">
+            <h1 id ='Head1'>Mathematics Registration</h1>
+            <nav>
+                <ul id ="navlist">
+                    <li class="navi"><a href="home.html">Home</a></li>
+                    <li class="navi"><a href="about.html">About</a></li>
+                    <li class="navi"><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="registration-form">
+            
+<form id="form" action="/submit_registration" method="post"><br><br>
+<div class="container">
+
+    <div class="form-control">
+    <h2>Mathematics Registration Form</h2>
+<label for="name">Name</label>
+<input type="text" id="name" name="name" required>
+<br><br>
+<small></small>
+    </div>
+
+    <div class="form-control">
+<label for="name">Last Name</label>
+<input type="text" id="lastname" name="lastname" required>
+<br><br>
+<small></small>
+    </div>
+
+    <div class="form-control succcess">
+<label for="email">Email</label>
+<input type="email" id="email" name="email" required>
+<br><br>
+<small></small>
+    </div>
+
+    <div class="form-control succcess">
+<label for="password">Password</label>
+<input type="password" id="password" name="password" required minlength="8">
+<br><br>
+<small></small>
+    </div>
+
+    <div class="form-control succcess">
+<button >Register</button>
+</div>
+</div>
+<script src="RegistrationForm.js" defer></script>
+</form>
+            
+        </section>
+    </main>
+    <footer>
+        <div class="container3">
+            <p>&copy; 2024 Mathematics. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
